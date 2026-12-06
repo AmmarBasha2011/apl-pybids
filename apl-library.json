@@ -1,0 +1,20 @@
+{
+  "name": "pybids",
+  "package": "pybids",
+  "version": "1.0.0",
+  "title": "مكتبة pybids — مكتبة bids للغة APL للغة APL",
+  "description": "مكتبة bids للغة APL. كلمات عربية للغة APL تلف حزمة bids.",
+  "entry": "pybids_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pybids"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pybids"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pybids"
+}
